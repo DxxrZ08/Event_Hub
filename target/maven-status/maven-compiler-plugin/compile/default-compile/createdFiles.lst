@@ -1,0 +1,6 @@
+com\lab\project404\util\DBConnection.class
+com\lab\project404\model\Registration.class
+com\lab\project404\servlet\ParticipantServlet.class
+com\lab\project404\model\Event.class
+com\lab\project404\model\Participant.class
+com\lab\project404\servlet\EventServlet.class
