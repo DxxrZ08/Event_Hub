@@ -29,7 +29,7 @@ public class ParticipantServlet extends HttpServlet {
             // Show registration form
             int eventId = Integer.parseInt(request.getParameter("eventId"));
             request.setAttribute("eventId", eventId);
-            request.getRequestDispatcher("/jsp/registerParticipant.jsp").forward(request, response);
+            request.getRequestDispatcher("/registerParticipant.jsp").forward(request, response);
         } else if (pathInfo.startsWith("/event/")) {
             // List participants for a specific event
             int eventId = Integer.parseInt(pathInfo.substring(7));
@@ -64,7 +64,7 @@ public class ParticipantServlet extends HttpServlet {
             }
             
             request.setAttribute("participants", participants);
-            request.getRequestDispatcher("/jsp/participants.jsp").forward(request, response);
+            request.getRequestDispatcher("/participants.jsp").forward(request, response);
         } catch (SQLException e) {
             e.printStackTrace();
             response.sendError(HttpServletResponse.SC_INTERNAL_SERVER_ERROR);
@@ -94,7 +94,7 @@ public class ParticipantServlet extends HttpServlet {
             
             request.setAttribute("eventId", eventId);
             request.setAttribute("participants", participants);
-            request.getRequestDispatcher("/jsp/participants.jsp").forward(request, response);
+            request.getRequestDispatcher("/participants.jsp").forward(request, response);
         } catch (SQLException e) {
             e.printStackTrace();
             response.sendError(HttpServletResponse.SC_INTERNAL_SERVER_ERROR);

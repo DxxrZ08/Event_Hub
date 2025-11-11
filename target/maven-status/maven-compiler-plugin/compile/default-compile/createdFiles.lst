@@ -1,6 +1,12 @@
-com\lab\project404\util\DBConnection.class
+com\lab\project404\servlet\LoginServlet.class
+com\lab\project404\servlet\LogoutServlet.class
 com\lab\project404\model\Registration.class
 com\lab\project404\servlet\ParticipantServlet.class
+com\lab\project404\dao\ActivityLogDAO.class
 com\lab\project404\model\Event.class
-com\lab\project404\model\Participant.class
+com\lab\project404\model\ActivityLog.class
 com\lab\project404\servlet\EventServlet.class
+com\lab\project404\util\DBConnection.class
+com\lab\project404\servlet\AdminDashboardServlet.class
+com\lab\project404\servlet\AuthenticationFilter.class
+com\lab\project404\model\Participant.class
